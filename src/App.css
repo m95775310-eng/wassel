@@ -1,0 +1,50 @@
+.app__title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* على الجوال لا يظهر الوصف، والعدّاد يأتي تحت العنوان مباشرة */
+.app__lead {
+  display: none;
+  margin-top: 4px;
+  color: var(--color-subtle);
+  font-size: 16px;
+}
+
+.app__count {
+  order: -1;
+  min-height: 21px;
+  margin-top: -10px;
+  color: var(--color-subtle);
+  font-size: 14px;
+}
+
+.app__intro {
+  order: -2;
+}
+
+.app__count-number {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .app__title {
+    font-size: 30px;
+  }
+
+  .app__lead {
+    display: block;
+  }
+
+  .app__intro,
+  .app__count {
+    order: 0;
+  }
+
+  .app__count {
+    margin-top: 0;
+  }
+}
