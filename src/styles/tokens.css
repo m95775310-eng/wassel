@@ -1,0 +1,40 @@
+/* المكان الوحيد للألوان والخطوط والمقاسات المشتركة (docs/التصميم.md §2 §3 §12) */
+:root {
+  --color-surface: #FFFFFF;
+  --color-page: #F8FAFC;
+  --color-ink: #0F172A;
+  --color-ink-soft: #334155;
+  --color-ink-muted: #475569;
+  --color-subtle: #64748B;
+  --color-line: #E2E8F0;
+  --color-line-soft: #F1F5F9;
+  --color-skeleton: #CBD5E1;
+  --color-brand: #3730A3;
+  --color-brand-deep: #312E81;
+  --color-brand-deeper: #1E1B4B;
+  --color-brand-tint: #E0E7FF;
+  --color-brand-wash: #EEF2FF;
+  --color-brand-mist: #C7D2FE;
+  --color-focus: #A5B4FC;
+  --color-success: #15803D;
+  --color-success-wash: #F0FDF4;
+  --color-danger: #DC2626;
+  --color-danger-deep: #B91C1C;
+  --color-danger-wash: #FEF2F2;
+  --color-on-dark: #FFFFFF;
+  --color-overlay: rgba(15, 23, 42, 0.45);
+  --color-shadow: rgba(15, 23, 42, 0.14);
+  --color-shimmer: rgba(255, 255, 255, 0.65);
+
+  --font-display: 'Noto Kufi Arabic', sans-serif;
+  --font-body: 'IBM Plex Sans Arabic', system-ui, sans-serif;
+
+  --radius-card: 16px;
+  --radius-control: 12px;
+  --touch-min: 40px;
+
+  /* أعمدة الجدول على الكمبيوتر: رأس الجدول وصفوفه يتشاركانها */
+  --orders-columns: 100px minmax(180px, 1.6fr) 130px 190px 140px 104px;
+
+  --duration-fast: 150ms;
+}

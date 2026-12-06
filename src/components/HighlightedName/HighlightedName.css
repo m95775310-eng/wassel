@@ -1,0 +1,6 @@
+.highlighted-name__match {
+  color: inherit;
+  background: var(--color-brand-tint);
+  border-radius: 4px;
+  padding-inline: 1px;
+}

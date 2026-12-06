@@ -1,0 +1,72 @@
+/* جدول واحد في HTML: بطاقات على الجوال، وجدول على الكمبيوتر، بـ CSS فقط */
+.orders-table__table,
+.orders-table__body {
+  display: block;
+  width: 100%;
+}
+
+.orders-table__body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* الرأس لا يظهر على الجوال لكنه يبقى لقارئ الشاشة */
+.orders-table__head {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+  .orders-table {
+    border: 1px solid var(--color-brand-deep);
+    border-radius: var(--radius-card);
+    background: var(--color-surface);
+    overflow: hidden;
+  }
+
+  .orders-table__scroll {
+    overflow-x: auto;
+  }
+
+  .orders-table__table {
+    min-width: 880px;
+  }
+
+  .orders-table__head {
+    position: static;
+    display: block;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    white-space: normal;
+  }
+
+  .orders-table__head-row {
+    display: grid;
+    grid-template-columns: var(--orders-columns);
+    gap: 16px;
+    padding: 13px 24px;
+    background: var(--color-brand-deep);
+    border-bottom: 1px solid var(--color-brand-deeper);
+    color: var(--color-on-dark);
+    font-size: 13px;
+    font-weight: 600;
+    text-align: start;
+  }
+
+  .orders-table__head-row > th {
+    padding: 0;
+    font-weight: inherit;
+    text-align: start;
+  }
+
+  .orders-table__body {
+    display: block;
+  }
+}

@@ -1,0 +1,38 @@
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 26px;
+  padding: 0 11px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--color-ink-muted);
+  background: var(--color-line-soft);
+}
+
+.status-badge[data-tone='new'] {
+  color: var(--color-brand-deep);
+  background: var(--color-brand-wash);
+}
+
+.status-badge__dot {
+  color: var(--color-brand);
+}
+
+.status-badge[data-tone='way'] {
+  color: var(--color-ink);
+  background: var(--color-line);
+}
+
+.status-badge[data-tone='done'] {
+  color: var(--color-success);
+  background: var(--color-success-wash);
+}
+
+@media (min-width: 768px) {
+  .status-badge {
+    height: 28px;
+  }
+}

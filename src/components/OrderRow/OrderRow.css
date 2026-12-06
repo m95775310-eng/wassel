@@ -1,0 +1,123 @@
+/* الجوال: بطاقة؛ التاريخ الكامل يأخذ سطره كي لا ينكسر */
+.order-row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas:
+    'name name amount'
+    'id date date'
+    'status . actions';
+  align-items: center;
+  gap: 6px 8px;
+  padding: 12px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: 14px;
+  background: var(--color-surface);
+  transition: background-color 120ms ease;
+}
+
+.order-row > td {
+  padding: 0;
+}
+
+.order-row__name {
+  grid-area: name;
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.order-row__amount {
+  grid-area: amount;
+  font-size: 17px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-align: end;
+}
+
+.order-row__currency {
+  color: var(--color-subtle);
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.order-row__id {
+  grid-area: id;
+  color: var(--color-subtle);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.order-row__date {
+  grid-area: date;
+  color: var(--color-subtle);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.order-row__status {
+  grid-area: status;
+}
+
+.order-row__actions {
+  grid-area: actions;
+  display: flex;
+  gap: 4px;
+}
+
+.order-row__action {
+  display: grid;
+  place-items: center;
+  width: var(--touch-min);
+  height: var(--touch-min);
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--color-ink-muted);
+  transition: background-color var(--duration-fast) ease, color var(--duration-fast) ease;
+}
+
+.order-row__action:hover {
+  background: var(--color-line-soft);
+}
+
+.order-row__action--delete:hover {
+  color: var(--color-danger);
+}
+
+/* الكمبيوتر: صف جدول بأعمدة مشتركة مع الرأس */
+@media (min-width: 768px) {
+  .order-row {
+    grid-template-columns: var(--orders-columns);
+    grid-template-areas: 'id name amount date status actions';
+    gap: 16px;
+    padding: 14px 24px;
+    border: 0;
+    border-top: 1px solid var(--color-line-soft);
+    border-radius: 0;
+  }
+
+  .order-row:first-child {
+    border-top: 0;
+  }
+
+  .order-row:hover {
+    background: var(--color-brand-wash);
+  }
+
+  .order-row__name,
+  .order-row__amount {
+    font-size: 16px;
+  }
+
+  .order-row__amount {
+    text-align: start;
+  }
+
+  .order-row__id {
+    font-size: 14px;
+  }
+
+  .order-row__date {
+    color: var(--color-ink-muted);
+    font-size: 14px;
+  }
+}
