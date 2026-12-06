@@ -30,7 +30,7 @@
 }
 
 .toolbar__input::placeholder {
-  color: var(--color-subtle);
+  color: var(--color-ink-muted);
 }
 
 .toolbar__input::-webkit-search-cancel-button {

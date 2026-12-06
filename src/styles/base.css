@@ -38,7 +38,7 @@ button:disabled {
 
 /* حلقة التركيز لا تُحذف أبداً */
 :focus-visible {
-  outline: 3px solid var(--color-focus);
+  outline: 3px solid var(--color-brand);
   outline-offset: 2px;
 }
 
