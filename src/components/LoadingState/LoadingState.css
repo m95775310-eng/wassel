@@ -1,0 +1,110 @@
+.loading-state {
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.loading-state__bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  background: var(--color-page);
+  color: var(--color-ink-muted);
+  font-size: 14px;
+}
+
+.loading-state__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-brand);
+}
+
+.loading-state__progress {
+  position: relative;
+  height: 4px;
+  overflow: hidden;
+  background: var(--color-brand-tint);
+}
+
+.loading-state__progress-fill {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 0;
+  width: 40%;
+  background: linear-gradient(90deg, var(--color-brand), var(--color-brand-mist), var(--color-brand));
+  animation: loading-progress 1.5s ease-in-out infinite;
+}
+
+.loading-state__rows {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.loading-state__row {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 16px;
+  padding: 18px;
+  overflow: hidden;
+  border-top: 1px solid var(--color-line-soft);
+}
+
+/* الجوال: 6 بطاقات فقط */
+.loading-state__row:nth-child(n + 7) {
+  display: none;
+}
+
+.loading-state__row::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, var(--color-shimmer), transparent);
+  transform: translateX(-100%);
+  animation: loading-shimmer 1.5s ease-in-out infinite;
+}
+
+.loading-state__block {
+  height: 12px;
+  border-radius: 6px;
+  background: var(--color-line);
+}
+
+.loading-state__block--short {
+  width: 60%;
+  background: var(--color-skeleton);
+}
+
+.loading-state__block--long {
+  width: 85%;
+}
+
+.loading-state__block--mid {
+  width: 45%;
+}
+
+@keyframes loading-progress {
+  from {
+    transform: translateX(-100%);
+  }
+
+  to {
+    transform: translateX(250%);
+  }
+}
+
+@keyframes loading-shimmer {
+  to {
+    transform: translateX(100%);
+  }
+}
+
+@media (min-width: 768px) {
+  .loading-state__row:nth-child(n + 7) {
+    display: grid;
+  }
+}
