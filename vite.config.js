@@ -4,8 +4,8 @@ import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
   plugins: [vue()],
-  // مؤقت: يُضبط على اسم المستودع في مرحلة النشر
-  base: './',
+  // اسم المستودع: الصفحة تُخدم من https://<user>.github.io/wassel-orders/
+  base: '/wassel-orders/',
   test: {
     environment: 'jsdom',
     include: ['tests/**/*.test.js'],
